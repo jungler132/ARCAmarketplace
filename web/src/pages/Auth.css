@@ -1,0 +1,84 @@
+.auth__inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding: clamp(6.5rem, 14vw, 7.5rem) 0 4rem;
+  align-items: start;
+}
+
+.auth__eyebrow {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.auth__inner h1 {
+  margin: 0.3rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.auth__hint {
+  margin: 1rem 0 0;
+  max-width: 28ch;
+  color: var(--muted);
+}
+
+.auth__form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.35rem;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.auth__form label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.auth__form input {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  padding: 0.75rem 0.85rem;
+  font-size: 0.95rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.auth__error {
+  margin: 0;
+  color: var(--danger);
+  font-size: 0.9rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.auth__switch {
+  margin: 0;
+  font-size: 0.85rem;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--muted);
+}
+
+.auth__switch a {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+  .auth__inner {
+    grid-template-columns: 1fr;
+  }
+}

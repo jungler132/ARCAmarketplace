@@ -1,0 +1,106 @@
+.store__inner {
+  padding: clamp(6.5rem, 14vw, 7.5rem) 0 4rem;
+}
+
+.store__back {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.store__eyebrow {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.store__inner h1,
+.store__header h1 {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.store__owner,
+.store__desc,
+.store__count {
+  margin: 0.7rem 0 0;
+  color: var(--muted);
+  max-width: 42ch;
+}
+
+.store__count {
+  margin-bottom: 2rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.store__error {
+  color: var(--danger);
+}
+
+.stores-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.store-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  transition: border-color 0.25s var(--ease);
+}
+
+.store-card:hover {
+  border-color: var(--ink);
+}
+
+.store-card a {
+  display: block;
+  padding: 1.25rem;
+}
+
+.store-card__owner {
+  margin: 0;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.store-card h2 {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.store-card__desc {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  min-height: 2.8em;
+}
+
+.store-card__count {
+  margin: 1rem 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .stores-grid {
+    grid-template-columns: 1fr;
+  }
+}

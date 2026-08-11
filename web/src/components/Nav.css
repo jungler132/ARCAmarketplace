@@ -1,0 +1,113 @@
+.nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem clamp(1rem, 4vw, 2.5rem);
+  pointer-events: none;
+}
+
+.nav--dark {
+  color: #f6f5f2;
+  background: linear-gradient(
+    180deg,
+    rgba(14, 14, 12, 0.72) 0%,
+    rgba(14, 14, 12, 0) 100%
+  );
+}
+
+.nav--light {
+  color: #141412;
+  background: rgba(246, 245, 242, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(20, 20, 18, 0.08);
+}
+
+.nav__brand,
+.nav__link,
+.nav__btn {
+  pointer-events: auto;
+}
+
+.nav__brand {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 4vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  flex-shrink: 0;
+  color: inherit;
+}
+
+.nav__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.55rem clamp(0.65rem, 1.8vw, 1.35rem);
+  max-width: min(100%, 40rem);
+}
+
+.nav__link,
+.nav__btn {
+  position: relative;
+  font-size: clamp(0.62rem, 2.2vw, 0.74rem);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.78;
+  transition: opacity 0.25s var(--ease);
+  white-space: nowrap;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.nav__link:hover,
+.nav__link.is-active,
+.nav__btn:hover {
+  opacity: 1;
+}
+
+.nav__cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav__badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.15rem;
+  height: 1.15rem;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background: currentColor;
+  color: var(--bg);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.nav--dark .nav__badge {
+  background: #f6f5f2;
+  color: #0e0e0c;
+}
+
+.nav--light .nav__badge {
+  background: #141412;
+  color: #f6f5f2;
+}
+
+@media (max-width: 720px) {
+  .nav__links {
+    max-width: none;
+    gap: 0.5rem 0.65rem;
+  }
+}

@@ -1,0 +1,169 @@
+:root {
+  --bg: #f6f5f2;
+  --bg-deep: #0e0e0c;
+  --ink: #141412;
+  --muted: #6b6a64;
+  --line: rgba(20, 20, 18, 0.12);
+  --accent: #2f4a3a;
+  --accent-soft: #dfe8e2;
+  --danger: #9b2c2c;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-ui: "Syne", system-ui, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(47, 74, 58, 0.07), transparent 42%),
+    radial-gradient(ellipse at 90% 20%, rgba(20, 20, 18, 0.04), transparent 40%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-weight: 400;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--accent);
+  color: #f6f5f2;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.page {
+  min-height: 100vh;
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1240px, calc(100% - 1.5rem));
+  margin-inline: auto;
+}
+
+@media (min-width: 640px) {
+  .container {
+    width: min(1240px, calc(100% - 2.5rem));
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.85rem;
+  padding: 0.7rem 1.25rem;
+  border: 1px solid transparent;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition:
+    background 0.3s var(--ease),
+    color 0.3s var(--ease),
+    border-color 0.3s var(--ease),
+    transform 0.3s var(--ease);
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn--light {
+  background: #f6f5f2;
+  color: var(--ink);
+}
+
+.btn--light:hover:not(:disabled) {
+  background: #fff;
+}
+
+.btn--ghost {
+  border-color: rgba(246, 245, 242, 0.45);
+  color: #f6f5f2;
+  background: transparent;
+}
+
+.btn--ghost:hover:not(:disabled) {
+  border-color: #f6f5f2;
+  background: rgba(246, 245, 242, 0.08);
+}
+
+.btn--solid {
+  background: var(--ink);
+  color: #f6f5f2;
+}
+
+.btn--solid:hover:not(:disabled) {
+  background: #000;
+}
+
+.btn--danger {
+  background: transparent;
+  border-color: var(--danger);
+  color: var(--danger);
+}
